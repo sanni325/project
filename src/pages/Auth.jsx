@@ -20,8 +20,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 
 const DEFAULT_CREDENTIALS = {
-  name: "Teja Sai",
-  email: "tejasai13052006@gmail.com",
+  name: "Sarha",
+  email: "sarha@gmail.com",
   password: "12345678",
 };
 
@@ -119,6 +119,17 @@ export default function Auth() {
       return;
     }
 
+    const trimmedEmail = registerForm.email.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(trimmedEmail)) {
+      setRegisterError("Please enter a valid email address.");
+      return;
+    }
+
+    if (registerForm.password.length < 6) {
+      setRegisterError("Password must be at least 6 characters.");
+      return;
+    }
+
     if (registerForm.password !== registerForm.confirm) {
       setRegisterError("Passwords do not match.");
       return;
@@ -126,7 +137,7 @@ export default function Auth() {
 
     registerMutation.mutate({
       full_name: registerForm.full_name.trim(),
-      email: registerForm.email.trim(),
+      email: trimmedEmail,
       password: registerForm.password,
     });
   };
@@ -165,7 +176,7 @@ export default function Auth() {
               <p className="text-xs uppercase tracking-wide text-purple-200">Demo Account</p>
               <h3 className="mt-2 text-xl font-semibold">Preloaded Profile</h3>
               <p className="mt-2 text-sm text-purple-100/90">
-                Sign in with the default account to explore the sample career data we prepared for Teja Sai.
+                Sign in with the default account to explore the sample career data we prepared for Sarha.
               </p>
               <div className="mt-4 space-y-2 text-sm">
                 <div className="flex items-center gap-2">
@@ -318,6 +329,7 @@ export default function Auth() {
                         }
                         autoComplete="new-password"
                         required
+                        minLength={6}
                         className="pr-12"
                       />
                       <button
@@ -343,6 +355,7 @@ export default function Auth() {
                         }
                         autoComplete="new-password"
                         required
+                        minLength={6}
                         className="pr-12"
                       />
                       <button

@@ -1,12 +1,12 @@
 {
   "currentUser": {
-    "id": "user-tejasai",
-    "email": "tejasai13052006@gmail.com",
-    "full_name": "Teja Sai",
+    "id": "user-sarha",
+    "email": "sarha@gmail.com",
+    "full_name": "Sarha",
     "role": "Career Explorer",
-    "current_role": "student",
+    "current_role": "Product Designer",
     "company": "",
-    "years_experience": 0,
+    "years_experience": 6,
     "industry": "Technology",
     "profile_type": "professional",
     "student_profile": {
@@ -33,39 +33,39 @@
     "created_date": "2025-11-10T10:54:42.934Z",
     "updated_date": "2025-11-10T10:54:42.934Z"
   },
-  "currentUserId": "user-tejasai",
+  "currentUserId": "user-sarha",
   "session": {
-    "token": "dXNlci10ZWphc2FpOjE3NjI3ODM2MTIwNTc6Y2Zwc25xZ2Q=",
-    "userId": "user-tejasai",
-    "created_at": "2025-11-10T14:06:52.057Z"
+    "token": "dXNlci1zYXJoYToxNzYyNzg2OTE4MDI1OjJkM2IycGUy",
+    "userId": "user-sarha",
+    "created_at": "2025-11-10T15:01:58.025Z"
   },
   "aiStatus": {
     "online": true,
     "lastModel": "gemini-2.0-flash-lite",
-    "lastChecked": "2025-11-10T13:12:51.761Z",
+    "lastChecked": "2025-11-10T15:01:30.722Z",
     "lastError": null,
     "usage": {
-      "promptTokenCount": 2254,
-      "candidatesTokenCount": 617,
-      "totalTokenCount": 2871,
+      "promptTokenCount": 2895,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 2928,
       "promptTokensDetails": [
         {
           "modality": "TEXT",
-          "tokenCount": 2254
+          "tokenCount": 2895
         }
       ],
       "candidatesTokensDetails": [
         {
           "modality": "TEXT",
-          "tokenCount": 617
+          "tokenCount": 33
         }
       ]
     },
     "offlineMessage": "I'm offline right now, so I'm sharing guidance from saved playbooks instead."
   },
   "profilesByUserId": {
-    "user-tejasai": {
-      "userId": "user-tejasai",
+    "user-sarha": {
+      "userId": "user-sarha",
       "goals": [
         {
           "title": "Complete Full Stack Product Builder",
@@ -79,8 +79,8 @@
           "id": "goal-12c3df57-2c4b-478b-8414-a95d8c64ee66",
           "created_date": "2025-11-10T13:04:38.993Z",
           "updated_date": "2025-11-10T13:04:38.993Z",
-          "created_by": "tejasai13052006@gmail.com",
-          "owner_id": "user-tejasai"
+          "created_by": "sarha@gmail.com",
+          "owner_id": "user-sarha"
         },
         {
           "id": "goal-1",
@@ -94,7 +94,7 @@
           "notes": "Need to gather testimonials from recent clients.",
           "created_date": "2025-10-06T10:54:42.934Z",
           "updated_date": "2025-11-08T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         },
         {
           "id": "goal-2",
@@ -108,7 +108,7 @@
           "notes": "Block Sunday mornings for coursework.",
           "created_date": "2025-10-21T10:54:42.934Z",
           "updated_date": "2025-11-10T13:09:53.376Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         },
         {
           "id": "goal-3",
@@ -122,7 +122,7 @@
           "notes": "Schedule monthly 1:1s with design manager.",
           "created_date": "2025-09-16T10:54:42.934Z",
           "updated_date": "2025-11-05T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         }
       ],
       "documents": [
@@ -142,7 +142,7 @@
           "is_current": true,
           "created_date": "2025-11-04T10:54:42.934Z",
           "updated_date": "2025-11-06T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         },
         {
           "id": "doc-2",
@@ -159,7 +159,7 @@
           "is_current": false,
           "created_date": "2025-11-04T10:54:42.934Z",
           "updated_date": "2025-11-05T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         }
       ],
       "jobApplications": [
@@ -180,7 +180,7 @@
           "follow_up_date": "2025-11-12",
           "created_date": "2025-10-23T10:54:42.934Z",
           "updated_date": "2025-11-09T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         },
         {
           "id": "job-2",
@@ -199,7 +199,7 @@
           "follow_up_date": "2025-11-20",
           "created_date": "2025-11-03T10:54:42.934Z",
           "updated_date": "2025-11-09T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         }
       ],
       "interviews": [
@@ -217,7 +217,7 @@
           "location": "Zoom",
           "created_date": "2025-11-09T10:54:42.934Z",
           "updated_date": "2025-11-09T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         }
       ],
       "skills": [
@@ -232,7 +232,7 @@
           "notes": "Partnered with frontend team to document tokens.",
           "created_date": "2025-11-05T10:54:42.934Z",
           "updated_date": "2025-11-08T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         },
         {
           "id": "skill-2",
@@ -245,22 +245,22 @@
           "notes": "Led quarterly roadmap review last week.",
           "created_date": "2025-11-02T10:54:42.934Z",
           "updated_date": "2025-11-07T10:54:42.934Z",
-          "created_by": "tejasai13052006@gmail.com"
+          "created_by": "sarha@gmail.com"
         }
       ],
       "conversations": [
         {
           "id": "convo-ce92a033-eff4-4390-b1ec-233f2c699e16",
           "agent_name": "career_advisor",
-          "ownerId": "user-tejasai",
-          "owner_id": "user-tejasai",
-          "ownerEmail": "tejasai13052006@gmail.com",
+          "ownerId": "user-sarha",
+          "owner_id": "user-sarha",
+          "ownerEmail": "sarha@gmail.com",
           "metadata": {
             "name": "Career Chat 11/10/2025, 6:40:15 PM",
             "type": "chat"
           },
           "created_date": "2025-11-10T13:10:15.113Z",
-          "updated_date": "2025-11-10T13:12:51.761Z",
+          "updated_date": "2025-11-10T15:01:30.722Z",
           "messages": [
             {
               "id": "msg-6f9dfd2b-d131-4dc8-96e7-f3b5758aad88",
@@ -328,6 +328,50 @@
               "created_at": "2025-11-10T13:12:51.761Z",
               "tool_calls": [],
               "model": "gemini-2.0-flash-lite"
+            },
+            {
+              "id": "msg-937a8238-76c2-476a-88ce-47181b980310",
+              "role": "user",
+              "content": "hey",
+              "created_at": "2025-11-10T14:17:00.616Z",
+              "tool_calls": []
+            },
+            {
+              "id": "msg-e4f5ed7a-8e04-448a-8295-87c35ad374f4",
+              "role": "assistant",
+              "content": "I'm offline right now, so I'm sharing guidance from saved playbooks instead.",
+              "created_at": "2025-11-10T14:17:00.693Z",
+              "tool_calls": []
+            },
+            {
+              "id": "msg-10c51103-0c92-42b4-9a7f-addb93299a7f",
+              "role": "user",
+              "content": "hello",
+              "created_at": "2025-11-10T14:36:31.004Z",
+              "tool_calls": []
+            },
+            {
+              "id": "msg-b51cd07f-249b-4697-a62c-19c78c1e3df1",
+              "role": "assistant",
+              "content": "Hello! How can I help you today? Are you working on a goal or need some advice? Let me know what's on your mind!",
+              "created_at": "2025-11-10T14:36:32.394Z",
+              "tool_calls": [],
+              "model": "gemini-2.0-flash-lite"
+            },
+            {
+              "id": "msg-f47f0460-53f8-4aa9-9e5a-27f9b45d1ca7",
+              "role": "user",
+              "content": "hello",
+              "created_at": "2025-11-10T15:01:27.862Z",
+              "tool_calls": []
+            },
+            {
+              "id": "msg-b35bfff6-450a-41ae-b71b-f56c20251dd8",
+              "role": "assistant",
+              "content": "Hello! How can I assist you today? Are you working on a specific goal or just looking for some information? Let me know what you have in mind!",
+              "created_at": "2025-11-10T15:01:30.722Z",
+              "tool_calls": [],
+              "model": "gemini-2.0-flash-lite"
             }
           ]
         }
@@ -346,7 +390,7 @@
           "test_date": "2025-10-29",
           "notes": "Completed three responsive challenges and received community feedback.",
           "certificate_url": "https://www.frontendmentor.io/solutions",
-          "created_by": "tejasai13052006@gmail.com",
+          "created_by": "sarha@gmail.com",
           "created_date": "2025-10-29T10:54:42.934Z",
           "updated_date": "2025-11-09T10:54:42.934Z"
         },
@@ -362,7 +406,7 @@
           "test_date": "2025-11-02",
           "notes": "Cleared the AWS Certified Cloud Practitioner prep exam simulator.",
           "certificate_url": "https://skillbuilder.aws/",
-          "created_by": "tejasai13052006@gmail.com",
+          "created_by": "sarha@gmail.com",
           "created_date": "2025-11-02T10:54:42.934Z",
           "updated_date": "2025-11-08T10:54:42.934Z"
         },
@@ -378,7 +422,7 @@
           "test_date": "2025-11-05",
           "notes": "Completed the building with ChatGPT API capstone and published a demo.",
           "certificate_url": "https://learn.deeplearning.ai/",
-          "created_by": "tejasai13052006@gmail.com",
+          "created_by": "sarha@gmail.com",
           "created_date": "2025-11-05T10:54:42.934Z",
           "updated_date": "2025-11-09T10:54:42.934Z"
         },
@@ -394,7 +438,7 @@
           "test_date": "2025-11-07",
           "notes": "Outlined 15 contracts cases and passed the cumulative knowledge quiz.",
           "certificate_url": "https://www.casebriefs.com/",
-          "created_by": "tejasai13052006@gmail.com",
+          "created_by": "sarha@gmail.com",
           "created_date": "2025-11-07T10:54:42.934Z",
           "updated_date": "2025-11-09T10:54:42.934Z"
         }
@@ -591,8 +635,8 @@
           "id": "careerQui-6a37e63d-e0d0-444d-bc01-efdeac6308fd",
           "created_date": "2025-11-10T12:57:49.753Z",
           "updated_date": "2025-11-10T12:57:49.753Z",
-          "created_by": "tejasai13052006@gmail.com",
-          "owner_id": "user-tejasai"
+          "created_by": "sarha@gmail.com",
+          "owner_id": "user-sarha"
         },
         {
           "type": "career_path",
@@ -785,8 +829,8 @@
           "id": "careerQui-e6e17121-274f-41a7-b693-e3c5bbc8e320",
           "created_date": "2025-11-10T11:45:58.358Z",
           "updated_date": "2025-11-10T11:45:58.358Z",
-          "created_by": "tejasai13052006@gmail.com",
-          "owner_id": "user-tejasai"
+          "created_by": "sarha@gmail.com",
+          "owner_id": "user-sarha"
         }
       ]
     },
@@ -905,14 +949,14 @@
   },
   "users": [
     {
-      "id": "user-tejasai",
-      "email": "tejasai13052006@gmail.com",
+      "id": "user-sarha",
+      "email": "sarha@gmail.com",
       "password": "12345678",
-      "full_name": "Teja Sai",
+      "full_name": "Sarha",
       "role": "Career Explorer",
-      "current_role": "student",
+      "current_role": "Product Designer",
       "company": "",
-      "years_experience": 0,
+      "years_experience": 6,
       "industry": "Technology",
       "profile_type": "professional",
       "student_profile": {
@@ -941,8 +985,8 @@
     },
     {
       "id": "user-92182c2c-ba44-4968-96a1-95d9bed5fbe3",
-      "full_name": "sarha",
-      "email": "sarha@gmail.com",
+      "full_name": "Sarha Secondary",
+      "email": "sarha1@gmail.com",
       "password": "12345678",
       "role": "Career Explorer",
       "current_role": "",

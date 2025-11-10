@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { createPageUrl } from "@/utils";
-import { Target, TrendingUp, MessageSquare, CheckCircle, Clock, Sparkles } from "lucide-react";
+import { Target, TrendingUp, MessageSquare, CheckCircle, Sparkles, ListChecks } from "lucide-react";
 import { Progress } from "@/components/ui/progress";
 
 export default function Dashboard() {
@@ -45,12 +45,20 @@ export default function Dashboard() {
                 ? `${user.current_role}${user.company ? ` at ${user.company}` : ''}`
                 : "Ready to advance your career journey?"}
             </p>
-            <Link to={createPageUrl("Chat")}> 
-              <Button className="bg-white text-purple-600 hover:bg-purple-50 font-semibold shadow-lg">
-                <MessageSquare className="w-5 h-5 mr-2" />
-                Chat with AI Advisor
-              </Button>
-            </Link>
+            <div className="flex flex-wrap items-center gap-3">
+              <Link to={createPageUrl("Chat")}>
+                <Button className="bg-white text-purple-600 hover:bg-purple-50 font-semibold shadow-lg">
+                  <MessageSquare className="w-5 h-5 mr-2" />
+                  Chat with AI Advisor
+                </Button>
+              </Link>
+              <Link to={createPageUrl("Quizzes")}>
+                <Button className="bg-blue-500/90 text-white hover:bg-blue-500 font-semibold shadow-lg border border-white/40">
+                  <ListChecks className="w-5 h-5 mr-2" />
+                  Explore Career Quizzes
+                </Button>
+              </Link>
+            </div>
           </div>
         </div>
 

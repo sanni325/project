@@ -1,7 +1,7 @@
 const REMOTE_STATE_ENDPOINT = "/api/state";
 const DEFAULT_USER_PASSWORD = "12345678";
-const SEED_USER_ID = "user-tejasai";
-const SEED_USER_EMAIL = "tejasai13052006@gmail.com";
+const SEED_USER_ID = "user-sarha";
+const SEED_USER_EMAIL = "sarha@gmail.com";
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const DEFAULT_OFFLINE_MESSAGE =
   "I'm offline right now, so I'm sharing guidance from saved playbooks instead.";
@@ -57,7 +57,7 @@ function createSeedUserProfile() {
     id: SEED_USER_ID,
     email: SEED_USER_EMAIL,
     password: DEFAULT_USER_PASSWORD,
-    full_name: "Teja Sai",
+  full_name: "Sarha",
     role: "Career Explorer",
     current_role: "Product Designer",
     company: "BrightPath Labs",
@@ -84,7 +84,7 @@ function createSeedUserProfile() {
       "UX Research",
       "Product Strategy",
     ],
-    bio: "Product designer focused on crafting inclusive experiences that help people navigate their careers with confidence.",
+  bio: "Product designer focused on crafting inclusive experiences that help people navigate their careers with confidence.",
     created_date: now,
     updated_date: now,
   };
@@ -103,8 +103,8 @@ const defaultData = {
     seedUserProfile,
     {
       id: "user-92182c2c-ba44-4968-96a1-95d9bed5fbe3",
-      full_name: "sarha",
-      email: "sarha@gmail.com",
+      full_name: "sarha1",
+      email: "sarha1@gmail.com",
       password: DEFAULT_USER_PASSWORD,
       role: "Career Explorer",
       current_role: "",
@@ -649,7 +649,7 @@ const defaultData = {
         {
           id: "msg-1",
           role: "assistant",
-          content: "Hi Teja! How can I support your career journey today?",
+          content: "Hi Sarha! How can I support your career journey today?",
           created_at: isoTimestampOffset(-3),
           tool_calls: [],
         },
@@ -1456,6 +1456,14 @@ export const careerVision = {
 
       const trimmedEmail = String(email).trim();
       const normalizedEmail = trimmedEmail.toLowerCase();
+
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(trimmedEmail)) {
+        throw new Error("Please provide a valid email address.");
+      }
+
+      if (String(password).length < 6) {
+        throw new Error("Password must be at least 6 characters long.");
+      }
 
       const exists = state.users.some((user) => user.email?.toLowerCase() === normalizedEmail);
       if (exists) {
